@@ -1,0 +1,6 @@
+{
+  "name": "StandKu",
+  "description": "Aplikasi rekap margin, omset, stok, dan manajemen harga jual fleksibel per stand untuk usaha pakaian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
